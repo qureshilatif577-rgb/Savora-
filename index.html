@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="nav-container">
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="logo">Savora</div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reservations">Reservations</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#chefs">Chefs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#chefs">Chefs</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero-slide active"
+            style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5')"></div>
+        <div class="hero-slide"
+            style="background-image:url('https://images.unsplash.com/photo-1541542684-4c8e1f1c9c1c')"></div>
+        <div class="hero-slide"
+            style="background-image:url('https://images.unsplash.com/photo-1528605248644-14dd04022da1')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Fine Dining<br><span>Redefined</span></h1>
+            <p>
+                Experience world‑class cuisine crafted with passion, precision, and the finest ingredients — a
+                destination for unforgettable moments.
+            </p>
+            <div class="hero-buttons">
+                <a href="#reservations"><button class="btn btn-primary">Book a Table</button></a>
+                <a href="#menu"><button class="btn btn-outline">View Menu</button></a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about" id="about">
+        <div class="about-container">
+
+            <!-- Images -->
+            <div class="about-images fade-in">
+                <img src="https://unsplash.com/photos/4_jhDO54BYg/download?force=true" alt="Restaurant interior" />
+                <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="Chef preparing food"
+                    class="secondary" />
+            </div>
+
+            <!-- Content -->
+            <div class="about-content fade-in">
+                <h5>OUR STORY</h5>
+                <h2>Crafting Culinary<br />Experiences Since 2010</h2>
+
+                <p>
+                    At Savora, dining is more than just food — it’s an experience.
+                    We blend tradition and innovation using the finest ingredients.
+                </p>
+
+                <p>
+                    Every plate is thoughtfully prepared to deliver elegance,
+                    flavor, and unforgettable moments.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>14+</h3>
+                        <span>Years of Excellence</span>
+                    </div>
+                    <div class="stat">
+                        <h3>120+</h3>
+                        <span>Signature Dishes</span>
+                    </div>
+                    <div class="stat">
+                        <h3>5★</h3>
+                        <span>Guest Rating</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="menu" id="menu">
+        <div class="menu-container">
+
+            <div class="menu-header">
+                <h5>OUR MENU</h5>
+                <h2>Signature Dishes</h2>
+            </div>
+
+            <!-- Menu Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="starters">Starters</button>
+                <button class="filter-btn" data-category="mains">Main Course</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="menu-items">
+
+                <div class="menu-item starters fade-in">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="">
+                    <div class="menu-info">
+                        <h3>Bruschetta</h3>
+                        <p>Grilled bread, tomatoes, basil & olive oil</p>
+                        <span>$9</span>
+                    </div>
+                </div>
+
+                <div class="menu-item mains fade-in">
+                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="">
+                    <div class="menu-info">
+                        <h3>Grilled Steak</h3>
+                        <p>Premium beef, herbs & red wine sauce</p>
+                        <span>$28</span>
+                    </div>
+                </div>
+
+                <div class="menu-item mains fade-in">
+                    <img src="menu.avif" alt="">
+                    <div class="menu-info">
+                        <h3>Creamy Pasta</h3>
+                        <p>Parmesan cream sauce & fresh herbs</p>
+                        <span>$18</span>
+                    </div>
+                </div>
+
+                <div class="menu-item desserts fade-in">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="">
+                    <div class="menu-info">
+                        <h3>Chocolate Lava Cake</h3>
+                        <p>Rich molten chocolate center</p>
+                        <span>$10</span>
+                    </div>
+                </div>
+
+                <div class="menu-item drinks fade-in">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e" alt="">
+                    <div class="menu-info">
+                        <h3>Signature Cocktail</h3>
+                        <p>Citrus blend with premium spirits</p>
+                        <span>$12</span>
+                    </div>
+                </div>
+
+                <div class="menu-item drinks fade-in">
+                    <img src="pizza.png" alt="">
+                    <div class="menu-info">
+                        <h3>Pizza</h3>
+                        <p>Lorem ipsum dolor sit amet</p>
+                        <span>$12</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section class="reservation" id="reservations">
+        <div class="reservation-container">
+
+            <div class="reservation-header">
+                <h5>RESERVATION</h5>
+                <h2>Book Your Table</h2>
+                <p>Reserve your spot online and enjoy a fine dining experience.</p>
+            </div>
+
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <input type="time" name="time" required>
+                </div>
+                <div class="form-group">
+                    <select name="guests" required>
+                        <option value="">Number of Guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7">7 Guests</option>
+                        <option value="8">8 Guests</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit">Book Table</button>
+                <p class="form-message" id="formMessage"></p>
+            </form>
+
+        </div>
+    </section>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-container">
+
+            <div class="testimonials-header">
+                <h5>TESTIMONIALS</h5>
+                <h2>What Our Guests Say</h2>
+            </div>
+
+            <!-- Swiper -->
+            <div class="swiper testimonials-swiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide testimonial-card">
+                        <div class="client-img">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="">
+                        </div>
+                        <p>“An absolutely stunning dining experience. The flavors, ambiance, and service were all
+                            exceptional.”</p>
+                        <div class="client-info">
+                            <h4>Emily Carter</h4>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide testimonial-card">
+                        <div class="client-img">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+                        </div>
+                        <p>“Every dish felt like a masterpiece. This is now my favorite restaurant in the city.”</p>
+                        <div class="client-info">
+                            <h4>James Wilson</h4>
+                            <span>Chef</span>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide testimonial-card">
+                        <div class="client-img">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+                        </div>
+                        <p>“From the warm welcome to the final dessert, everything was perfect. Highly recommended!”</p>
+                        <div class="client-info">
+                            <h4>Sophia Martinez</h4>
+                            <span>Restaurant Guest</span>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide testimonial-card">
+                        <div class="client-img">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="">
+                        </div>
+                        <p>“The ambiance and food were top-notch. I can’t wait to come back!”</p>
+                        <div class="client-info">
+                            <h4>Michael Brown</h4>
+                            <span>Food Blogger</span>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide testimonial-card">
+                        <div class="client-img">
+                            <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="">
+                        </div>
+                        <p>“A luxurious dining experience with incredible flavors and presentation.”</p>
+                        <div class="client-info">
+                            <h4>Olivia Johnson</h4>
+                            <span>Restaurant Guest</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <section class="chefs" id="chefs">
+        <div class="chefHeading">
+            <h4>Chefs</h4>
+            <h1>Meet Our Profissional chefs</h1>
+        </div>
+        <div class="chefBox">
+            <div class="box">
+                <img src="chefs-1.jpg" alt="">
+                <div class="info">
+
+                    <h1>Brown Jhon</h1>
+                    <h4>Master Chef</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente odit blanditiis tempore dicta
+                        sunt
+                        nulla doloribus ipsum officia commodi rerum!</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="chefs-2.jpg" alt="">
+                <div class="info">
+
+                    <h1>Brown Jhon</h1>
+                    <h4>Master Chef</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente odit blanditiis tempore dicta
+                        sunt
+                        nulla doloribus ipsum officia commodi rerum!</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="chefs-3.jpg" alt="">
+                <div class="info">
+
+                    <h1>Brown Jhon</h1>
+                    <h4>Master Chef</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente odit blanditiis tempore dicta
+                        sunt
+                        nulla doloribus ipsum officia commodi rerum!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Swiper CSS -->
+
+    <section class="gallery" id="gallery">
+        <div class="gallery-container">
+
+            <div class="gallery-header">
+                <h5>GALLERY</h5>
+                <h2>Our Culinary Moments</h2>
+            </div>
+
+            <!-- Swiper -->
+            <div class="swiper gallery-swiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide gallery-card">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Grilled Steak">
+                    </div>
+
+                    <div class="swiper-slide gallery-card">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Chocolate Lava Cake">
+                    </div>
+
+                    <div class="swiper-slide gallery-card">
+                        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1"
+                            alt="Chef preparing dish">
+                    </div>
+
+                    <div class="swiper-slide gallery-card">
+                        <img src="image-1.jpg" alt="Restaurant interior">
+                    </div>
+
+                    <div class="swiper-slide gallery-card">
+                        <img src="https://images.unsplash.com/photo-1520880867055-1e30d1cb001c" alt="Pasta Dish">
+                    </div>
+
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Swiper JS -->
+
+
+    <section class="contact" id="contact">
+        <div class="contact-container">
+
+            <div class="contact-header">
+                <h5>CONTACT US</h5>
+                <h2>Get In Touch</h2>
+                <p>Have questions or feedback? Send us a message and we'll get back to you promptly.</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group full-width">
+                    <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+                <p class="form-message" id="contactMessage"></p>
+            </form>
+
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Logo & About -->
+            <div class="footer-section">
+                <h2 class="footer-logo">LuxuryBites</h2>
+                <p>Experience fine dining with exquisite flavors, elegant ambiance, and exceptional service.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"><img src="facebook.png" alt=""></i></a>
+                    <a href="#"><i class="fab fa-instagram"><img src="instagram.jfif" alt=""></i></a>
+                    <a href="#"><i class="fab fa-twitter"><img src="twiter.png" alt=""></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"><img src="pinterest.png" alt=""></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#chefs">Chefs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reservations">Reservation</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Street, Gourmet City</p>
+                <p><i class="fas fa-phone-alt"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@luxurybites.com</p>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get the latest updates and offers.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+                <p class="newsletter-message" id="newsletterMessage"></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 LuxuryBites. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="scrtipt.js"></script>
+</body>
+
+</html>
